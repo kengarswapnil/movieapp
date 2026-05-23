@@ -1,0 +1,15 @@
+.Custom{
+  margin-top: 80px;
+}
+
+.customImg{
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+}
+
+.customM{
+  height: 300px;
+  width: 100%;
+  border-radius:10px ;
+}
